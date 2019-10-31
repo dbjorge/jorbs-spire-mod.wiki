@@ -7,6 +7,7 @@ We want to have one character (The Wanderer) in a reasonably complete and playte
 * [ ] Ensure compatibility with Slay the Spire v2 (the current beta branch with the Watcher update)
 * [ ] Add issue/PR templates
 * [ ] Make card masking/resizing part of the build process
+* [ ] Remove base characters/cards
 
 # Wanderer
 ## Code
@@ -15,6 +16,8 @@ We want to have one character (The Wanderer) in a reasonably complete and playte
 * [ ] Update all card upgrade effects per [design spreadsheet](https://docs.google.com/spreadsheets/d/1GY0eJsooEp361hWFL2lD-uPVa5-l-7g4f4FtyKs-k7Q/edit#gid=219617890)
 * [ ] Make a pass through the whole [design spreadsheet](https://docs.google.com/spreadsheets/d/1GY0eJsooEp361hWFL2lD-uPVa5-l-7g4f4FtyKs-k7Q/edit#gid=219617890) and update effects whose design has changed since initial implementation
 * [ ] Make a pass through [Character: Wanderer open issues](https://github.com/dbjorge/jorbs-spire-mod/issues?q=is%3Aopen+is%3Aissue+label%3A%22Character%3A+Wanderer%22)
+* [ ] Implement relics
+* [ ] Implement events
 
 ## Art
 * [ ] Create final card art for all cards (see [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1ajB6D68koSNPv9IFrXG7kBQp3FNUik2Qt91aKTZvTpg/edit#gid=0))
