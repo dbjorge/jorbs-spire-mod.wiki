@@ -31,6 +31,10 @@ We want to have one character (The Wanderer) in a reasonably complete and playte
 * [ ] Event scenes
 * [ ] Combat model + animation (in progress by chevy28360)
 
+## Playtesting
+* [ ] Some balance testing at A20
+* [ ] Possibly some balance testing at lower ascensions
+
 # Future work
 After the Wanderer is in a releasable state, the next broad areas of work will be:
 * Character: The Cull
